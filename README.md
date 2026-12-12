@@ -12,6 +12,8 @@
 2. Switch to **Ambiguous address** and turn on **Show only issues**. The target deliberately omits town and country until the originator provides verified address data.
 3. Compare **Remittance clipped**, **Currency changed**, and **Reference replaced**. Each blocks release for a different reason. Inspect both raw excerpts and download the evidence as JSON.
 
+4. Open **Try your own edit**. Change the target amount, currency, address, reference or narrative to see the evidence, XML and release gate recompute as you type. Each trial edits one field; picking another field restores the original base. The field search and issues toggle can be combined without changing the release gate itself.
+
 ## Decision rules
 
 | Finding | Lab decision |
