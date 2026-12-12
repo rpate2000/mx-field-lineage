@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore field-level evidence in a synthetic ISO 20022 migration."><title>MX Field Lineage Workbench</title>
+<link rel="stylesheet" href="style.css"><script src="evidence.js" defer></script><script src="app.js" defer></script></head>
+<body><header class="top"><a href="./" class="symbol">MX<span>↗</span></a><span>PAYMENTS ENGINEERING STUDIES / 02</span><a href="https://github.com/rpate2000/mx-field-lineage">Source on GitHub ↗</a></header>
+<main>
+<section class="hero"><div><p class="index">TRANSLATION ASSURANCE · SYNTHETIC CASE STUDY</p><h1>Field Lineage<br><i>Workbench.</i></h1><p class="lede">A payment can translate without an error and still mean something different. Follow each field from a legacy message excerpt to an ISO 20022-inspired XML target, then decide if the conversion is safe to release.</p></div><aside class="diagram" aria-hidden="true"><div>01<span>SOURCE</span></div><div>02<span>MAP</span></div><div>03<span>VERIFY</span></div></aside></section>
+<nav class="pick" aria-label="Translation scenarios"><strong>CHOOSE A TEST CASE</strong><div id="cases"></div></nav>
+<section class="brief" aria-live="polite"><div><p class="index">SIMULATED RELEASE GATE</p><h2 id="scenario"></h2><p id="subtitle"></p></div><div class="gate"><strong id="gate"></strong><p id="decision"></p></div></section>
+<section class="comparison" aria-labelledby="compare-title">
+<div class="bar"><div><h2 id="compare-title">Compare the evidence</h2><p>Select a field to see the comparison rule and why it passed or failed.</p></div><button id="focus" type="button" aria-pressed="false">Show only issues</button></div>
+<div class="columns"><span>01 / Legacy excerpt</span><span>02 / Field mapping</span><span>03 / XML target</span></div>
+<div id="rows"></div><p id="empty" hidden>No issues in this case. All five selected fields passed the lab checks.</p>
+</section>
+<section class="inspection" aria-label="Message excerpts"><details><summary>Inspect source message excerpt</summary><pre id="source"></pre></details><details><summary>Inspect pacs.008-inspired XML fragment</summary><pre id="target"></pre></details><button id="download" type="button">Download case evidence ↓</button></section>
+<footer><p><strong>About the model.</strong> Synthetic examples, simplified legacy excerpts, and a teaching subset inspired by <a href="https://www.iso20022.org/iso-20022-message-definitions?search=pacs.008">ISO 20022 pacs.008</a> and <a href="https://www.swift.com/standards/iso-20022/iso-20022-faqs/swift-ai-address-structuring-model">Swift's address structuring guidance</a>. Not connected to any payment network and not an official schema or market-practice validator.</p><p>Rydham Patel · Payments &amp; Analytics Portfolio</p></footer>
+</main></body></html>
